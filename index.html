@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yiğit — Student Developer</title>
+  <meta name="description" content="Personal portfolio of Yiğit, a student developer interested in web technologies, frontend development and UI/UX design.">
+  <meta name="theme-color" content="#171717">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23171717'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='700' text-anchor='middle' fill='%23F5A742' font-family='sans-serif'%3EY%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav" id="top">
+  <div class="container nav__inner">
+    <a href="#home" class="logo" data-nav>Ali Yiğit Boyacı</a>
+    <nav class="nav__links" id="menu" aria-label="Main">
+      <a href="#home" data-nav data-i18n="nav.home">Home</a>
+      <a href="#about" data-nav data-i18n="nav.about">About</a>
+      <a href="#work" data-nav data-i18n="nav.work">Work</a>
+      <a href="#contact" data-nav data-i18n="nav.contact">Contact</a>
+      <a href="#contact" class="btn btn--mobile" data-nav data-i18n="nav.cta">Let's talk</a>
+    </nav>
+    <div class="nav__actions">
+      <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch language">
+        <span data-lang-opt="en" class="is-active">EN</span>
+        <span class="lang-toggle__sep">/</span>
+        <span data-lang-opt="tr">TR</span>
+      </button>
+      <a href="#contact" class="btn btn--desktop" data-nav data-i18n="nav.cta">Let's talk</a>
+      <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HOME / BENTO -->
+  <section class="container bento-wrap" id="home">
+    <div class="bento bento--top">
+      <article class="card card--profile reveal">
+        <p class="eyebrow" data-i18n="profile.role">A Student Developer</p>
+        <h1 data-i18n-html="profile.heading">Ali Yiğit<br>Boyacı</h1>
+        <p class="card__text" data-i18n="profile.desc">I'm a student developer passionate about web technologies, modern interfaces, and creating useful digital products. I enjoy turning ideas into functional applications while continuously improving my development and design skills.</p>
+        <a href="#about" class="arrow" aria-label="Go to About" data-nav><svg><use href="#i-arrow"/></svg></a>
+      </article>
+
+      <a class="card card--social s-github reveal" href="https://github.com/yigitbyc" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" class="outline"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+      </a>
+      <a class="card card--social s-mail reveal" data-config="email" href="mailto:yigitbyc1512@gmail.com" aria-label="Email">
+        <svg viewBox="0 0 24 24" class="outline"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="m3 7 9 6.5L21 7"/></svg>
+      </a>
+      <a class="card card--social s-linkedin reveal" data-config="linkedin" href="https://www.linkedin.com/in/ali-yi%C4%9Fit-boyac%C4%B1-152584382/" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" class="outline"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg>
+      </a>
+      <a class="card card--social s-extra reveal" data-config="instagram" href="https://www.instagram.com/yigitbyc" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" class="outline"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".7" fill="#f5f5f5" stroke="none"/></svg>
+      </a>
+
+      <article class="card card--hero reveal">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Education</p>
+          <h2 class="hero-title" data-i18n-html="hero.title">Istanbul Technical<br>University</h2>
+          <p class="hero-sub" data-i18n="hero.sub">Geophysical Engineering</p>
+        </div>
+        <div class="hero-badge">
+          <img src="assets/images/itu-logo.png" alt="Istanbul Technical University logo" width="400" height="222">
+        </div>
+      </article>
+    </div>
+
+    <div class="bento bento--bottom">
+      <article class="card card--skills reveal" id="skills-card">
+        <ul class="skill-grid" aria-label="Skills">
+          <li title="HTML5"><svg viewBox="0 0 48 48"><path fill="#E44D26" d="m6 4 3.5 38L24 46l14.5-4L42 4z"/><path fill="#F16529" d="M24 42.4 36 39l3-31H24z"/><path fill="#fff" d="M24 19h-8.700l-.4-5H24V9H9.400l1.400 15.500H24zm0 15.500-.1.050-7.300-2-.5-5.500h-5l.9 10.500 11.900 3.300z"/><path fill="#EBEBEB" d="M24 24.500h6.200l-.6 6.600-5.600 1.500v5.200L35.900 34.500l.1-.9 1.300-14.600H24v5z"/></svg></li>
+          <li title="CSS3"><svg viewBox="0 0 48 48"><path fill="#1572B6" d="m6 4 3.500 38L24 46l14.500-4L42 4z"/><path fill="#33A9DC" d="M24 42.400 36 39l3-31H24z"/><path fill="#fff" d="M24 19.500h-9.600l-.4-5H24V10H9l1.400 15H24zm0 14.800-.1.050-7.300-2-.5-5.400h-4.800l.9 10.400 11.800 3.300z"/><path fill="#EBEBEB" d="M24 25h6.200l-.6 6.600-5.600 1.500v5.200l11.900-3.800.1-.9L37.300 19H24z"/></svg></li>
+          <li title="JavaScript"><svg viewBox="0 0 48 48"><rect x="5" y="5" width="38" height="38" rx="3" fill="#F7DF1E"/><path d="M19 36.500c.7 1.200 1.600 2.100 3.200 2.100 1.400 0 2.200-.7 2.200-1.600 0-1.100-.9-1.500-2.400-2.200l-.8-.3c-2.400-1-4-2.300-4-5 0-2.500 1.900-4.400 4.900-4.400 2.100 0 3.600.7 4.700 2.600l-2.600 1.700c-.6-1-1.200-1.400-2.100-1.400-1 0-1.600.6-1.600 1.400 0 1 .6 1.400 2 2l.8.3c2.800 1.200 4.500 2.400 4.500 5.100 0 2.900-2.300 4.500-5.400 4.500-3 0-5-1.400-5.900-3.300zm-11.500.3c.5.900 1 1.600 2.100 1.600 1.100 0 1.800-.4 1.800-2.100V25.500h3.300v11.400c0 3.500-2 5.100-5 5.100-2.700 0-4.200-1.400-5-3.100z" fill="#000" transform="translate(5 -2)"/></svg></li>
+          <li title="Git"><svg viewBox="0 0 48 48"><path fill="#F05033" d="M45 22.400 25.600 3a2.900 2.900 0 0 0-4.100 0l-4 4 5.100 5.100a3.400 3.400 0 0 1 4.300 4.300l4.900 4.900a3.400 3.400 0 1 1-2 1.900l-4.600-4.600v12a3.400 3.400 0 1 1-2.800-.1V19.500a3.400 3.400 0 0 1-1.800-4.500l-5-5.100L3 22.400a2.900 2.900 0 0 0 0 4.100L22.400 46a2.900 2.900 0 0 0 4.100 0L45 27a2.900 2.900 0 0 0 0-4.600z"/></svg></li>
+          <li title="GitHub"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 .5a11.5 11.500 0 0 0-3.640 22.410c.58.1.79-.25.79-.56v-2c-3.200.7-3.880-1.360-3.880-1.360-.52-1.330-1.280-1.690-1.280-1.690-1.040-.71.080-.7.080-.7 1.150.08 1.760 1.180 1.760 1.180 1.030 1.760 2.700 1.250 3.360.96.100-.75.400-1.250.730-1.540-2.560-.29-5.250-1.280-5.250-5.700 0-1.260.45-2.290 1.180-3.100-.12-.29-.51-1.470.11-3.060 0 0 .97-.31 3.170 1.180a11 11 0 0 1 5.780 0c2.200-1.490 3.170-1.180 3.170-1.180.63 1.590.23 2.770.11 3.060.74.810 1.180 1.840 1.180 3.100 0 4.430-2.700 5.400-5.270 5.690.41.360.78 1.060.78 2.140v3.170c0 .31.21.67.8.56A11.500 11.500 0 0 0 12 .5z"/></svg></li>
+          <li title="Figma"><svg viewBox="0 0 48 48"><path fill="#F24E1E" d="M16 4h8v13h-8a6.500 6.500 0 0 1 0-13z" transform="translate(0 0)"/><path fill="#FF7262" d="M24 4h8a6.500 6.500 0 0 1 0 13h-8z"/><path fill="#A259FF" d="M16 17h8v13h-8a6.500 6.500 0 0 1 0-13z"/><circle fill="#1ABCFE" cx="30.500" cy="23.500" r="6.500"/><path fill="#0ACF83" d="M16 30h8v6.500A6.500 6.500 0 1 1 16 30z"/></svg></li>
+        </ul>
+        <div class="card__foot">
+          <div><span class="label" data-i18n="skills.label">Most Used</span><h3 data-i18n="skills.title">Skills</h3></div>
+          <a href="#about" class="arrow" aria-label="Go to About" data-nav><svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <a class="card card--projects reveal" href="#work" data-nav aria-label="View projects">
+        <div class="works">
+          <span class="works__bg" aria-hidden="true" data-i18n="projects.watermark">MY WORKS</span>
+          <figure class="device d1"><img src="assets/projects/subvio.svg" alt="Subvio project preview" loading="lazy" width="320" height="200"></figure>
+          <figure class="device d2"><img src="assets/projects/doxtc.svg" alt="Doxtc project preview" loading="lazy" width="320" height="200"></figure>
+        </div>
+        <div class="card__foot">
+          <div><span class="label" data-i18n="projects.label">Showcase</span><h3 data-i18n="projects.title">Projects</h3></div>
+          <span class="arrow"><svg><use href="#i-arrow"/></svg></span>
+        </div>
+      </a>
+
+      <a class="card card--hobby reveal" href="#about" data-nav aria-label="About me">
+        <div class="hobby__img"><img src="assets/images/profilfoto.jpg" alt="Yiğit" loading="lazy" width="320" height="200"></div>
+        <div class="card__foot">
+          <div><span class="label" data-i18n="me.label">About Me</span><h3 data-i18n="me.title">That's Me</h3></div>
+          <span class="arrow"><svg><use href="#i-arrow"/></svg></span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="container section" id="about">
+    <div class="section__head reveal"><p class="eyebrow" data-i18n="about.eyebrow">About</p><h2 class="section-title" data-i18n-html="about.title">Who I Am</h2></div>
+    <div class="about-grid">
+      <article class="card card--pad card--about reveal">
+        <div class="about__text">
+          <p class="lead" data-i18n="about.lead">I'm Yiğit, a student developer interested in web technologies, frontend development, and user interface design.</p>
+          <p data-i18n="about.p1">I enjoy building digital products, experimenting with new ideas, and combining development with thoughtful design.</p>
+          <p data-i18n="about.p2">My goal is to continuously improve my skills and turn creative ideas into useful applications.</p>
+        </div>
+        <div class="about__media">
+          <img src="assets/images/profilfoto.jpg" alt="Ali Yiğit Boyacı" loading="lazy">
+        </div>
+      </article>
+      <div class="about-side">
+        <article class="card card--pad card--alt reveal">
+          <span class="label" data-i18n="about.eduLabel">Education</span>
+          <h3 data-i18n="about.eduSchool">Istanbul Technical University</h3>
+          <p data-i18n="about.eduDept">Geophysical Engineering</p>
+        </article>
+        <article class="card card--pad card--alt reveal">
+          <span class="label" data-i18n="about.intLabel">Interests</span>
+          <ul class="tags">
+            <li data-i18n="int.web">Web Development</li>
+            <li data-i18n="int.frontend">Frontend Development</li>
+            <li data-i18n="int.mobile">Mobile Apps</li>
+            <li data-i18n="int.ai">Artificial Intelligence</li>
+            <li data-i18n="int.uiux">UI/UX Design</li>
+            <li data-i18n="int.products">Digital Products</li>
+          </ul>
+        </article>
+        <article class="card card--pad card--alt reveal">
+          <span class="label" data-i18n="about.toolsLabel">Tools I build with</span>
+          <ul class="tags">
+            <li>Antigravity</li><li>Claude</li><li>Google Gemini</li><li>Google Stitch</li><li>GitHub</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="container section" id="work">
+    <div class="section__head reveal"><p class="eyebrow" data-i18n="work.eyebrow">Showcase</p><h2 class="section-title" data-i18n="work.title">Selected projects</h2></div>
+    <div class="project-list">
+      <article class="card project reveal" id="subvio">
+        <div class="project__media"><img src="assets/projects/subvio.svg" alt="Subvio project preview" loading="lazy" width="640" height="400"></div>
+        <div class="project__body">
+          <span class="label" data-i18n="subvio.label">Productivity</span>
+          <h3>Subvio</h3>
+          <p data-i18n="subvio.desc">Subvio is a modern productivity and time management application that combines Pomodoro sessions, task management, daily planning, and calendar features in one place. It transforms daily tasks into a structured, time-based workflow with a navigation-inspired interface. The application includes productivity statistics, achievements, profile settings, and customizable dark and light themes, providing a focused and organized user experience.</p>
+          <ul class="tags">
+            <li data-i18n="subvio.t1">Pomodoro</li>
+            <li data-i18n="subvio.t2">Task Management</li>
+            <li data-i18n="subvio.t3">Daily Planning</li>
+            <li data-i18n="subvio.t4">Dark / Light Themes</li>
+          </ul>
+          <ul class="tags tags--tech">
+            <li>HTML5</li><li>CSS3</li><li>Vanilla JavaScript</li><li>LocalStorage</li><li>Git</li><li>GitHub Pages</li>
+          </ul>
+          <div class="links">
+            <a class="btn btn--sm" data-config="subvioGithub" href="https://github.com/yigitbyc/Subvio" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn--sm" data-config="subvioLive" href="https://yigitbyc.github.io/Subvio/" target="_blank" rel="noopener" data-i18n="work.live">Live demo</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card project project--rev reveal" id="doxtc">
+        <div class="project__media"><img src="assets/projects/doxtc.svg" alt="Doxtc project preview" loading="lazy" width="640" height="400"></div>
+        <div class="project__body">
+          <span class="label" data-i18n="doxtc.label">Document &amp; File Tools</span>
+          <h3>Doxtc</h3>
+          <p data-i18n="doxtc.desc">Doxtc is an all-in-one document and file management application designed for seamless PDF editing, file conversion, and image processing. It offers a comprehensive collection of tools, including PDF merging, splitting, compression, encryption, watermarking, signing, and page management. Users can also convert documents between PDF, Word, Excel, PowerPoint, HTML, and image formats, as well as compress, resize, convert, and crop images. Built with privacy in mind, all file processing takes place locally on the user's device without uploading documents to external servers. With offline-first PWA support, a responsive interface, and Android compatibility through Capacitor, Doxtc provides a secure and convenient file management experience across devices.</p>
+          <ul class="tags">
+            <li data-i18n="doxtc.t1">PDF Tools</li>
+            <li data-i18n="doxtc.t2">File Conversion</li>
+            <li data-i18n="doxtc.t3">Image Processing</li>
+            <li data-i18n="doxtc.t4">Offline-First PWA</li>
+          </ul>
+          <ul class="tags tags--tech">
+            <li>HTML5</li><li>CSS3</li><li>Vanilla JavaScript (ES Modules)</li><li>LocalStorage</li><li>Service Workers</li><li>PWA</li><li>Capacitor</li><li>PDF.js</li><li>pdf-lib</li><li>SheetJS (XLSX)</li><li>PptxGenJS</li><li>Mammoth</li><li>JSZip</li><li>SortableJS</li><li>Canvas API</li><li>OffscreenCanvas</li><li>Web Workers</li><li>Git</li><li>GitHub Pages</li>
+          </ul>
+          <div class="links">
+            <a class="btn btn--sm" data-config="doxtcGithub" href="https://github.com/yigitbyc/Doxtc" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn--sm" data-config="doxtcLive" href="https://yigitbyc.github.io/Doxtc/" target="_blank" rel="noopener" data-i18n="work.live">Live demo</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="container section" id="contact">
+    <article class="card contact reveal">
+      <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+      <h2 class="hero-title" data-i18n-html="contact.title">Have an idea?<br>Let's talk.</h2>
+      <div class="contact__links">
+        <a class="btn" data-config="email" href="mailto:yigitbyc1512@gmail.com" data-i18n="contact.email">Email</a>
+        <a class="btn" href="https://github.com/yigitbyc" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" data-config="linkedin" href="https://www.linkedin.com/in/ali-yi%C4%9Fit-boyac%C4%B1-152584382/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" data-config="instagram" href="https://www.instagram.com/yigitbyc" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn" data-config="x" href="https://x.com/yigitbyc7" target="_blank" rel="noopener">X</a>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="#home" class="logo" data-nav>Ali Yiğit Boyacı</a>
+    <nav aria-label="Footer">
+      <a href="#home" data-nav data-i18n="nav.home">Home</a>
+      <a href="#about" data-nav data-i18n="nav.about">About</a>
+      <a href="#work" data-nav data-i18n="nav.work">Work</a>
+      <a href="#contact" data-nav data-i18n="nav.contact">Contact</a>
+    </nav>
+    <p>© <span id="year">2026</span> Yiğit. <span data-i18n="footer.rights">All rights reserved.</span></p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/interactions.js"></script>
+</body>
+</html>
